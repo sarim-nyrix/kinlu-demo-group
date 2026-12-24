@@ -15,6 +15,7 @@ Open `index.html`, or serve the folder with any static web server. There is noth
 | `exec.js` | Leadership briefs |
 | `sap.js` | With your SAP, and the measured result |
 | `tip.js` | Explanations behind each colour |
+| `how.js` | How each screen is calculated |
 | `land.js` | Map dots |
 
 The models are real but learn from invented records, so their scores are not evidence of real-world accuracy.
