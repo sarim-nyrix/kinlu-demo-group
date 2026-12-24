@@ -4,7 +4,7 @@ A concept simulator by Nyrix for a group intelligence office: one place that hea
 
 **Every company, customer, conversation and number is invented.** The group shown does not exist.
 
-Open `index.html`, or serve the folder with any static web server. There is nothing to build. Press **Start demo** for a two-minute walkthrough.
+Open `index.html`, or serve the folder with any static web server. There is nothing to build. Press **Start demo** for an 18-step walkthrough of about four minutes.
 
 | File | What it holds |
 |---|---|
